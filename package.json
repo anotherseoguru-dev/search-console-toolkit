@@ -1,0 +1,14 @@
+{
+  "name": "@anotherseoguru/search-console-mcp",
+  "version": "1.0.0",
+  "description": "Google Search Console for Claude, Cursor and other MCP clients. Runs on your computer, read only, no dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "search-console-mcp": "server.js" },
+  "files": ["server.js", "lib", "skills", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["mcp", "mcp-server", "google-search-console", "seo", "claude", "cursor"],
+  "homepage": "https://anotherseoguru.com",
+  "repository": { "type": "git", "url": "git+https://github.com/anotherseoguru-dev/search-console-toolkit.git" }
+}
